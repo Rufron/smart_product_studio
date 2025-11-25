@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;
+  color: #0f172a;
+  background-color: #f6f8fc;
+  --primary: #000080;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #eef2ff;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+.btn-primary {
+  @apply bg-primary text-white font-semibold px-4 py-2 rounded-md shadow-sm hover:bg-primary/90 transition focus:outline-none focus:ring-2 focus:ring-primary/40 disabled:opacity-60 disabled:cursor-not-allowed;
+}
+
+.card {
+  @apply bg-white rounded-xl shadow-sm border border-slate-100;
+}
+
+.line-clamp-1,
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.line-clamp-1 {
+  -webkit-line-clamp: 1;
+}
+
+.line-clamp-2 {
+  -webkit-line-clamp: 2;
+}
