@@ -2,6 +2,20 @@
 
 Production-like Vue 3 + Tailwind dashboard that completes the "Frontend Technical Test – Vue.js, Tailwind CSS, Pinia" requirements. It authenticates against the DummyJSON API, manages session state with Pinia/localStorage, and provides product CRUD flows styled with the primary accent `#000080`.
 
+## Live project link
+https://smart-product-studio.vercel.app/#/login
+
+### Demo Credentials
+DummyJSON recently rotated their sample accounts. Use:
+- Username: `emilys`
+- Password: `emilyspass`
+
+> If the service rotates credentials again, run `curl https://dummyjson.com/users` to list fresh `username` / `password` pairs.
+
+## Product image
+![Preview](./image.png)
+
+
 ## Tech Stack
 - Vite + Vue 3 (Composition API)
 - Pinia for state, Vue Router (hash history)
@@ -15,12 +29,7 @@ npm run dev
 ```
 Open `http://localhost:5173/#/login`.
 
-### Demo Credentials
-DummyJSON recently rotated their sample accounts. Use:
-- Username: `emilys`
-- Password: `emilyspass`
 
-> If the service rotates credentials again, run `curl https://dummyjson.com/users` to list fresh `username` / `password` pairs.
 
 ## Scripts
 - `npm run dev` – Vite dev server
